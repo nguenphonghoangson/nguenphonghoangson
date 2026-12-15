@@ -9,17 +9,7 @@
 
 <!-- Social Icons Only -->
 <p align="center">
-  <a href="https://fb.com/nguenphonghoangson" target="_blank" rel="noreferrer">
-    <img src="https://cdn.simpleicons.org/facebook/1877F2" alt="Facebook" width="26" height="26" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://instagram.com/nguenphonghoangson" target="_blank" rel="noreferrer">
-    <img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="26" height="26" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://discord.com/" target="_blank" rel="noreferrer" title="nguenphonghoangson#3852">
-    <img src="https://cdn.simpleicons.org/discord/5865F2" alt="Discord: nguenphonghoangson#3852" width="26" height="26" />
-  </a>
+  <a href="https://fb.com/nguenphonghoangson" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/facebook/1877F2" alt="Facebook" width="26" height="26" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://discord.com/" target="_blank" rel="noreferrer" title="nguenphonghoangson#3852"><img src="https://cdn.simpleicons.org/discord/5865F2" alt="Discord: nguenphonghoangson#3852" width="26" height="26" /></a>
 </p>
 
 ---
