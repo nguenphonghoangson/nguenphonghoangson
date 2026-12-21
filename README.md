@@ -10,7 +10,7 @@
 
 ---
 
-#### `PART 01` · `$ cat Nguenphonghoangson.cs`
+#### `$ cat Nguenphonghoangson.cs`
 
 ```csharp
 namespace Nguenphonghoangson.GameDev
@@ -35,7 +35,7 @@ namespace Nguenphonghoangson.GameDev
 
 ---
 
-#### `PART 02` · `$ show running-config`
+#### `$ show running-config`
 
 ```console
 nguenphonghoangson@infra:~$ show running-config
